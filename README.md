@@ -67,6 +67,18 @@ TVM802-specific improvements include:
 Download the ready-to-run Windows package from the GitHub Releases page.
 Java 21 (64-bit) is required.
 
+## TVM802B Visual Home fiducial
+
+The TVM802B profile uses a fixed black circular fiducial, approximately
+`1.25 mm` in diameter, for repeatable X/Y coordinates after mechanical homing.
+The fiducial must be attached to a fixed metal part of the machine, remain
+visible to the moving camera, and be taught separately on every machine.
+
+![Qihe TVM802B Visual Home fiducial](docs/qihe-tvm802b/visual-home-fiducial.jpg)
+
+The coordinates stored in the supplied configuration belong to the tested
+machine and must not be copied to another TVM802B without verification.
+
 This project remains licensed under the GNU General Public License v3.0 and
 retains the original OpenPnP attribution.
 
